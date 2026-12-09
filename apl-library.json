@@ -1,20 +1,20 @@
 {
-  "name": "tensorfs",
-  "package": "tensorfs",
-  "version": "1.0.0",
-  "title": "مكتبة tensorfs — مكتبة tensorfs للغة APL للغة APL",
-  "description": "مكتبة tensorfs للغة APL. كلمات عربية للغة APL تلف حزمة tensorfs.",
-  "entry": "tensorfs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tensorfs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tensorfs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tensorfs"
+ "name": "tensorfs",
+ "package": "tensorfs",
+ "version": "1.0.0",
+ "title": "مكتبة tensorfs للغة APL",
+ "description": "مكتبة tensorfs للغة APL. كلمات عربية للغة APL تلف حزمة tensorfs.",
+ "entry": "tensorfs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tensorfs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tensorfs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tensorfs"
 }
