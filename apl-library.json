@@ -3,7 +3,7 @@
  "package": "tensorfs",
  "version": "1.0.0",
  "title": "مكتبة tensorfs للغة APL",
- "description": "مكتبة tensorfs للغة APL. كلمات عربية للغة APL تلف حزمة tensorfs.",
+ "description": "تخزين أوزان النماذج ومشاركتها بصيغة موصوفة بأسماء عربية: الملفات والمخزن.",
  "entry": "tensorfs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
